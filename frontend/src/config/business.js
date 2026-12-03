@@ -15,8 +15,8 @@ export const packages = [
   {
     name: "Starter",
     pages: "1 page",
-    price: 350,
-    priceLabel: "R350",
+    price: 150,
+    priceLabel: "R150",
     tagline: "One powerful page that gets you found.",
     features: [
       "Single-page website",
@@ -29,8 +29,8 @@ export const packages = [
   {
     name: "Standard",
     pages: "3 pages",
-    price: 600,
-    priceLabel: "R600",
+    price: 350,
+    priceLabel: "R350",
     popular: true,
     tagline: "Everything a small business needs.",
     features: [
@@ -44,8 +44,8 @@ export const packages = [
   {
     name: "Business",
     pages: "5 to 10 pages",
-    price: 1500,
-    priceLabel: "R1,500",
+    price: 700,
+    priceLabel: "R700",
     tagline: "A full website for a growing business.",
     features: [
       "Up to 10 pages",

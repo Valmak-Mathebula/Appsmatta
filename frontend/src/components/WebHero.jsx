@@ -1,9 +1,18 @@
 import { FaWhatsapp, FaCheckCircle, FaGift } from "react-icons/fa";
 import { whatsappLink, packages } from "../config/business";
+import heroBackground from "../images/website-hero-building.webp";
 
 function WebHero() {
   return (
-    <section className="bg-white" style={{ paddingTop: 70, paddingBottom: 70 }}>
+    <section
+      style={{
+        paddingTop: 90,
+        paddingBottom: 90,
+        color: "#fff",
+        // dark-blue fade on the left keeps the white text readable over the photo
+        background: `linear-gradient(90deg, rgba(4,18,58,0.78) 0%, rgba(4,18,58,0.55) 50%, rgba(4,18,58,0.1) 100%), url(${heroBackground}) center / cover no-repeat`,
+      }}
+    >
       <div className="container">
         <div className="row align-items-center">
           <div className="col-lg-7">
@@ -17,22 +26,22 @@ function WebHero() {
               <br />
               For South African Businesses
               <br />
-              <span className="text-primary">From R350</span>
+              <span style={{ color: "#ffc107" }}>From R150</span>
             </h1>
 
-            <p className="lead mb-4 text-muted">
+            <p className="lead mb-4" style={{ color: "rgba(255,255,255,0.88)" }}>
               Get a professional, mobile-friendly website for your business. See it live for a full
               week, free of charge, before you pay a cent.
             </p>
 
             <div className="mb-4">
               {[
-                "Websites from R350, no hidden costs",
+                "Websites from R150, no hidden costs",
                 "Hosting from R60 per month",
                 "WhatsApp support in the evenings and all weekend",
               ].map((t) => (
                 <p key={t} className="mb-2">
-                  <FaCheckCircle className="text-success me-2" />
+                  <FaCheckCircle className="me-2" style={{ color: "#4ade80" }} />
                   {t}
                 </p>
               ))}
@@ -48,14 +57,14 @@ function WebHero() {
                 <FaWhatsapp className="me-2" />
                 Start Free 1 Week Sample
               </a>
-              <a href="#pricing" className="btn btn-outline-primary btn-lg px-4 py-3">
+              <a href="#pricing" className="btn btn-outline-light btn-lg px-4 py-3">
                 See Pricing
               </a>
             </div>
           </div>
 
           <div className="col-lg-5 mt-5 mt-lg-0">
-            <div className="shadow-lg rounded-4 p-4 bg-white mx-auto" style={{ maxWidth: 440 }}>
+            <div className="shadow-lg rounded-4 p-4 bg-white text-dark mx-auto" style={{ maxWidth: 440 }}>
               <h4 className="fw-bold mb-4">Pricing</h4>
               {packages.map((p) => (
                 <div key={p.name} className="d-flex justify-content-between align-items-center border-bottom py-3">
